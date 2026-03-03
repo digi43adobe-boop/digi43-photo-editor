@@ -1,0 +1,5 @@
+{
+  "name": "Cloudinary Image Editor",
+  "description": "An online image editing tool powered by Cloudinary's free API. Upload, resize, apply filters, and adjust images in real-time.",
+  "requestFramePermissions": []
+}
